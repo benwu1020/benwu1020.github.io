@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="GT 的個人電子名片｜排球、創意與科技。" />
+  <title>GT — Digital Card</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="GT home"><span class="brand-dot"></span>GT<span class="brand-light">/26</span></a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#about" data-i18n="navAbout">關於我</a>
+      <a href="#court" data-i18n="navCourt">球場日誌</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+    <div class="controls">
+      <button class="icon-btn language-btn" type="button" aria-label="Switch language">EN</button>
+      <button class="icon-btn theme-btn" type="button" aria-label="Toggle theme"><span class="theme-icon">◐</span></button>
+      <button class="menu-btn" type="button" aria-label="Open menu"><i></i><i></i></button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section">
+      <div class="hero-copy">
+        <p class="eyebrow reveal" data-i18n="heroEyebrow">01 — 個人電子名片</p>
+        <h1 class="hero-title"><span class="reveal" data-i18n="heroName">居踢 · GT</span><strong class="gradient-text reveal" data-i18n="heroFocus">用每一球，</strong><strong class="gradient-text reveal" data-i18n="heroFocus2">打出自己的節奏。</strong></h1>
+        <p class="hero-description reveal" data-i18n="heroDescription">白天設計數位體驗，傍晚在球網前起跳。我相信專注、協作與一點不服輸，能讓平凡的回合變得漂亮。</p>
+        <div class="hero-actions reveal">
+          <a class="button primary magnetic" href="#contact"><span data-i18n="heroCta">一起合作</span><b>↗</b></a>
+          <a class="text-link" href="#about"><span data-i18n="heroExplore">探索我的世界</span> <b>↓</b></a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Abstract volleyball visual">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+        <div class="glow glow-one"></div><div class="glow glow-two"></div>
+        <div class="volleyball"><span></span><span></span><span></span><span></span></div>
+        <p class="art-label">SPIKE / <em>CREATE</em> / REPEAT</p>
+        <div class="coordinates">25.0330° N<br>121.5654° E</div>
+      </div>
+      <div class="scroll-cue"><span></span><small data-i18n="scroll">向下捲動</small></div>
+    </section>
+
+    <section id="about" class="about section">
+      <div class="section-head">
+        <p class="eyebrow" data-i18n="aboutEyebrow">02 — 關於 GT</p>
+        <h2 data-i18n="aboutTitle">活在靈感與<br><em>擊球聲</em>之間。</h2>
+      </div>
+      <div class="about-grid">
+        <article class="statement card">
+          <span class="quote">“</span>
+          <p data-i18n="quote">我不是最快的人，但我總想再多跑一步，把還在空中的可能性救回來。</p>
+          <div class="signature"><span>GT</span><small data-i18n="signature">創意工作者 · 排球愛好者</small></div>
+        </article>
+        <div class="profile card">
+          <div class="profile-photo"><div class="face"><i></i><i></i><b></b></div><div class="photo-rings"></div></div>
+          <div><p class="mono">PROFILE_01</p><h3 data-i18n="profileTitle">把好奇心<br>做成作品。</h3><p data-i18n="profileText">現居台北的互動設計師，喜歡把複雜的事做得直覺，把日常裡的小發現變成能感受的體驗。</p></div>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong data-count="8">0</strong><span data-i18n="stat1">年設計經驗</span></div>
+        <div class="stat"><strong data-count="127">0</strong><span data-i18n="stat2">場排球對戰</span></div>
+        <div class="stat"><strong data-count="34">0</strong><span data-i18n="stat3">完成的專案</span></div>
+        <div class="stat"><strong data-count="100">0</strong><span data-i18n="stat4">% 對生活好奇</span></div>
+      </div>
+    </section>
+
+    <section id="court" class="court section">
+      <div class="section-head split">
+        <div><p class="eyebrow" data-i18n="courtEyebrow">03 — 場上場下</p><h2 data-i18n="courtTitle">每個回合，<br><em>都是練習。</em></h2></div>
+        <p class="court-intro" data-i18n="courtIntro">排球教會我的事，總會在工作裡再發生一次：讀懂隊友、持續移動，然後在對的時間全力起跳。</p>
+      </div>
+      <div class="journal-grid">
+        <article class="journal-card large"><div class="card-number">01 / 03</div><div class="court-lines"></div><span class="volley-mark">V</span><div class="journal-content"><p class="mono">WEEKEND LEAGUE</p><h3 data-i18n="journal1">扣球之前，<br>先學會相信。</h3><p data-i18n="journal1Text">2025 春季聯賽｜自由球員</p></div></article>
+        <article class="journal-card lime"><div class="card-number">02 / 03</div><span class="star">✳</span><div class="journal-content"><p class="mono">SIDE PROJECT</p><h3 data-i18n="journal2">讓運動，<br>更好玩一點。</h3><p data-i18n="journal2Text">球友揪團小程式 · 發起人</p></div></article>
+        <article class="journal-card blue"><div class="card-number">03 / 03</div><div class="sound-wave"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="journal-content"><p class="mono">CURRENT LOOP</p><h3 data-i18n="journal3">球鞋摩擦聲<br>與夏夜歌單。</h3><p data-i18n="journal3Text">最近循環播放：Dayglow</p></div></article>
+      </div>
+    </section>
+
+    <section class="principles section">
+      <p class="eyebrow" data-i18n="principleEyebrow">04 — 我相信</p>
+      <div class="principle-list">
+        <p><span>01</span><b data-i18n="principle1">好設計讓人少想一點，感受多一點。</b><i>↗</i></p>
+        <p><span>02</span><b data-i18n="principle2">最好的傳球，是讓隊友能自在發揮。</b><i>↗</i></p>
+        <p><span>03</span><b data-i18n="principle3">保持初學者的眼睛，與專業者的耐心。</b><i>↗</i></p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section">
+      <p class="eyebrow" data-i18n="contactEyebrow">05 — LET'S MAKE SOMETHING</p>
+      <h2 data-i18n="contactTitle">有個想法？<br><span>一起把它打出去。</span></h2>
+      <a class="email magnetic" href="mailto:hello@gt-studio.tw">hello@gt-studio.tw <b>↗</b></a>
+      <div class="contact-foot"><p data-i18n="location">TAIPEI, TAIWAN · AVAILABLE FOR SELECT PROJECTS</p><div class="socials"><a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="LinkedIn">IN</a><a href="#" aria-label="Behance">BE</a></div></div>
+    </section>
+  </main>
+  <footer><span>© 2026 GT STUDIO</span><span data-i18n="footer">DESIGNED WITH MOVEMENT</span></footer>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
